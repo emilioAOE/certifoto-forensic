@@ -4838,6 +4838,116 @@ No puedes entrar por tu cuenta. Deja el aviso por escrito, pide la intervención
 
 No tienes que vivir con el daño indefinidamente, pero antes de reparar registra todo, consigue un informe técnico y presupuestos. Si hay un seguro involucrado, pregunta primero si el liquidador necesita inspeccionar.`,
   },
+  {
+    slug: "caida-supermercado-fotos-lesion-prueba-indemnizacion",
+    title: "Caída en un supermercado o local: qué fotos tomar de la lesión y del lugar para pedir una indemnización",
+    excerpt:
+      "El piso se seca, el letrero aparece y el moretón se borra en dos semanas. Si te caíste dentro de un supermercado, un mall o una tienda, las fotos del lugar y de tu lesión son las que sostienen lo que después podrás cobrar.",
+    date: "2026-12-03",
+    author: "Equipo CertiFoto",
+    category: "Evidencia Digital",
+    readMinutes: 8,
+    content: `Vas por el pasillo de los lácteos, pisas una mancha de yogur que nadie limpió y terminas en el suelo con la muñeca torcida. Un guardia te ayuda a levantarte, alguien trae un trapero y en diez minutos el pasillo está impecable. Una semana después, con el yeso puesto y la licencia médica en la mano, el local responde por correo que "no hay antecedentes de una condición insegura en la fecha indicada".
+
+Ese es el problema de las caídas en locales comerciales: el lugar se ordena enseguida y la lesión cambia día a día. Lo que no quedó registrado en el momento es muy difícil de reconstruir después. Esta guía se concentra en eso: qué fotografiar, cómo y cuándo, para que tu registro siga sirviendo cuando haya que discutir cuánto se debe pagar.
+
+> Esta nota es informativa y no constituye asesoría legal. Para tu caso particular, consulta a un abogado.
+
+## Por qué las fotos influyen en lo que puedes cobrar
+
+En Chile, el que te caigas dentro de un local no basta para que te indemnicen. Hay que acreditar dos cosas: que la caída se debió a una condición insegura que el local debía controlar, y cuál fue el daño que te causó.
+
+La base legal está en dos lugares. La Ley 19.496 de protección de los derechos de los consumidores reconoce el derecho a la seguridad en el consumo (artículo 3, letra d) y sanciona al proveedor que, actuando con negligencia, causa un menoscabo al consumidor por fallas en la seguridad del servicio (artículo 23). Y el Código Civil obliga a reparar el daño a quien lo causa por culpa o negligencia (artículos 2314 y 2329).
+
+En ambos caminos, la discusión de fondo se reduce a preguntas que las fotos ayudan a responder:
+
+- **¿Había una condición peligrosa?** Un líquido en el suelo, un desnivel, una baldosa suelta, una góndola mal apilada.
+- **¿Estaba señalizada?** La ausencia de un letrero de piso mojado en el momento de la caída es un hecho que se prueba mejor con una imagen que con un recuerdo.
+- **¿Qué tan grave fue la lesión y cuánto duró?** Esto es lo que más pesa al momento de fijar el monto: gastos médicos, días sin trabajar y el dolor y la limitación que tuviste que soportar.
+
+Mientras más preciso sea el registro de la lesión y de su evolución, más fácil es conectar cada gasto y cada día de licencia con la caída.
+
+## Antes de levantarte del todo: el lugar
+
+Si puedes moverte y no hay riesgo para tu salud, los primeros minutos son los más valiosos. Si no puedes, pídele a tu acompañante o a otro cliente que tome las fotos con tu teléfono o con el suyo.
+
+**1. La causa de la caída.** El charco, el producto derramado, la baldosa rota, el cable atravesado, el borde de la escalera gastado. De cerca, con algún objeto de referencia para que se entienda el tamaño.
+
+**2. La toma general.** Desde unos metros, mostrando el pasillo completo, la señalética del sector y los productos de la góndola. Sirve para ubicar el punto exacto y para que cualquiera entienda cómo era el lugar.
+
+**3. La ausencia de advertencia.** Encuadra el sector de manera que se vea que no había letrero, cono ni cinta. Si aparece uno después, fotografía también ese momento: la secuencia habla sola.
+
+**4. La iluminación y el entorno.** Luces apagadas, un sector oscuro, un piso brillante o una rampa sin pasamanos son parte de la condición insegura.
+
+**5. Tu calzado.** Una foto de las suelas de tus zapatos ayuda a responder de antemano el argumento de que la caída se debió a un calzado inadecuado.
+
+**6. Las cámaras.** Fotografía dónde están las cámaras de seguridad que apuntan al sector. Eso permite pedir después, de manera concreta, las grabaciones de ese ángulo y esa hora, antes de que se sobrescriban.
+
+Un video corto recorriendo el lugar, sin cortes, complementa muy bien las fotos.
+
+## La lesión: el registro que más se olvida
+
+La lesión es la parte que más influye en lo que se puede cobrar y, paradójicamente, la que menos gente fotografía de manera ordenada.
+
+- **El mismo día.** Hinchazón, raspones, cortes, hematomas. Una toma general de la zona y otra de cerca, con buena luz y sin filtros.
+- **Los días siguientes.** Un hematoma cambia de color y extensión. Fotografía la misma zona cada dos o tres días, desde el mismo ángulo y con la misma luz, hasta que se resuelva.
+- **El tratamiento.** El yeso, la férula, los puntos, las muletas, la cicatriz. Cada etapa es una prueba de cuánto duró la recuperación.
+- **Las consecuencias en tu vida diaria.** Si no pudiste trabajar, manejar o cuidar a tus hijos, las fotos del apoyo que necesitaste ayudan a explicar el impacto real.
+- **La cicatriz final.** Si queda una marca permanente, fotografíala cuando el médico dé el alta.
+
+Junto a esa serie, ordena la documentación médica: el registro de atención de urgencia del mismo día, los informes, las órdenes de exámenes, las licencias médicas y las boletas de medicamentos, kinesiología y traslados. Las fotos muestran la lesión; los documentos fijan su gravedad y su costo.
+
+## Lo que se registra en el local antes de irte
+
+- **Deja constancia en el local.** Pide hablar con el encargado y que quede registro interno del accidente. Fotografía el documento si te entregan una copia.
+- **Usa el libro de reclamos.** Escribe qué pasó, dónde y a qué hora, y fotografía la hoja con tu reclamo antes de devolverlo.
+- **Identifica a los testigos.** Nombre y teléfono de quienes vieron la caída o las condiciones del pasillo.
+- **Guarda la boleta.** Una boleta de compra o el registro de pago con tarjeta acredita que estabas en el local a esa hora.
+
+## Cómo tomar y guardar las fotos para que no se puedan cuestionar
+
+Una foto sirve como prueba en la medida en que se pueda confiar en ella. Algunas reglas simples:
+
+- **Sin edición.** Nada de filtros, recortes ni ajustes de brillo. Una corrección inocente permite a la otra parte cuestionar todo el set.
+- **Conserva los originales.** Las fotos que se reenvían por WhatsApp se recomprimen y pierden metadatos. Úsalas para avisar, no como respaldo.
+- **Fecha y contenido verificables.** Certifica los archivos originales con un mecanismo que acredite cuándo existían y que no han cambiado desde entonces; es lo que hace CertiFoto, que asigna a cada foto una huella digital SHA-256 y una fecha verificable.
+- **Respalda fuera del teléfono.** Si pierdes o cambias el celular, no puedes perder la prueba.
+
+La Ley 19.799 reconoce validez a los documentos electrónicos, y una fotografía digital lo es. Lo que se discute en juicio no es si la foto se admite, sino cuánto peso darle, y ese peso depende de que se pueda demostrar que nadie la alteró.
+
+## De las fotos al monto: qué se puede reclamar
+
+Con el registro completo, el reclamo suele incluir tres partidas:
+
+- **Daño emergente.** Lo que efectivamente pagaste: atención médica, exámenes, medicamentos, kinesiología, traslados, ropa o lentes que se rompieron en la caída.
+- **Lucro cesante.** Lo que dejaste de ganar durante la recuperación, en especial si eres independiente o si la licencia no cubrió todo tu ingreso.
+- **Daño moral.** El dolor, la angustia y la limitación que sufriste. Aquí la serie de fotos de la lesión y de su evolución pesa mucho, porque muestra lo que una cifra no alcanza a explicar.
+
+Cuánto se puede obtener depende de la gravedad de la lesión, de cuánto tiempo te afectó y de qué tan sólida sea la prueba. Si quieres entender cómo se valoran estos casos en tribunales, esta guía explica [qué puedes reclamar al local por una caída y cómo se calcula](https://www.cuantojuicio.cl/blog/caida-en-local-comercial-demanda-danos), con los caminos de la Ley del Consumidor y de la responsabilidad civil.
+
+## Por qué vía se reclama y en qué plazo
+
+- **El propio local.** Muchas veces el primer paso es un reclamo formal con las fotos, la constancia médica y los gastos. Algunos establecimientos tienen seguros de responsabilidad civil que cubren estos accidentes.
+- **El SERNAC.** Sirve para dejar el antecedente y abrir una instancia de mediación con la empresa.
+- **El Juzgado de Policía Local.** Conoce de las infracciones a la Ley 19.496 y de la indemnización que se pide junto con ellas.
+- **La demanda civil.** Cuando las lesiones son graves o el monto es alto, la demanda de indemnización de perjuicios ante un juzgado civil permite discutir todos los daños.
+
+Los plazos importan. La acción por las infracciones a la Ley del Consumidor tiene su propio plazo de prescripción, fijado en el artículo 26 de esa ley, y la acción civil extracontractual prescribe en cuatro años desde el hecho (artículo 2332 del Código Civil). Pero la prueba se deteriora mucho antes: las grabaciones se borran, el pasillo se repara y el hematoma desaparece.
+
+## Preguntas frecuentes
+
+### ¿Sirven las fotos que tomó otra persona?
+
+Sí. Pídele que te envíe los archivos originales, no una captura ni un reenvío comprimido, y anota su nombre y teléfono: además de autor de las fotos puede ser testigo.
+
+### ¿Qué pasa si no alcancé a fotografiar el lugar?
+
+Vuelve lo antes posible y registra el sector igual, dejando claro en qué fecha tomaste las fotos. Pide por escrito al local que conserve las grabaciones de las cámaras. Y documenta con cuidado tu lesión y su evolución, que sigue estando a tu alcance.
+
+### ¿Me pueden culpar a mí por la caída?
+
+La otra parte puede alegar que no fuiste cuidadoso o que tu calzado era inadecuado, y eso puede reducir el monto. Por eso conviene fotografiar también tus zapatos, la iluminación y la falta de señalización: son las respuestas a esos argumentos.`,
+  },
 ];
 
 /**
