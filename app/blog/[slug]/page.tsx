@@ -7,9 +7,11 @@ import { BlogContent } from "@/components/marketing/BlogContent";
 import { BlogCta } from "@/components/marketing/BlogCta";
 import { BlogCover } from "@/components/blog/BlogCover";
 import { BlogStickyCta } from "@/components/marketing/BlogStickyCta";
+import { BlogWhatsApp, WhatsAppFlotante } from "@/components/marketing/WhatsApp";
 import { blogCtas } from "@/lib/blog-cta";
 import { fuentesParaPost } from "@/lib/blog-fuentes";
 import { SITE_AUTHOR } from "@/lib/site-author";
+import { whatsappDeArticulo } from "@/lib/whatsapp";
 import {
   BLOG_POSTS,
   getPostBySlug,
@@ -65,6 +67,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
   const related = getRelatedPosts(params.slug);
   const { mid, end } = blogCtas(post.category, post.slug);
   const fuentes = fuentesParaPost(post.slug, post.category);
+  const wa = whatsappDeArticulo(post.slug, post.title);
 
   const faqItems = extractFaqItems(post.content);
 
@@ -185,6 +188,9 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
           />
         </div>
 
+        {/* Para quien tiene el problema hoy: WhatsApp con el asistente */}
+        <BlogWhatsApp titulo={wa.titulo} mensaje={wa.mensaje} slug={post.slug} />
+
         {/* Fuentes y legislación */}
         <div className="mt-12 rounded-xl border border-gray-200 bg-gray-50 p-6">
           <h2 className="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-3">
@@ -231,7 +237,8 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
         </div>
       </article>
 
-      <BlogStickyCta slug={post.slug} />
+      <BlogStickyCta slug={post.slug} mensaje={wa.mensaje} />
+      <WhatsAppFlotante mensaje={wa.mensaje} articulo={post.slug} soloEscritorio />
 
       {/* Related */}
       {related.length > 0 && (

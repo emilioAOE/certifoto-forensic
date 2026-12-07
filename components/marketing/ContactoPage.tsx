@@ -5,6 +5,7 @@ import { MapPin, MessageSquare, Send, CheckCircle, Coins } from "lucide-react";
 import { LandingHeader } from "@/components/landing/LandingHeader";
 import { LandingFooter } from "@/components/landing/LandingFooter";
 import { PACKS, formatCLP, type Pack } from "@/lib/packs";
+import { WHATSAPP_VISIBLE, enlaceWhatsApp } from "@/lib/whatsapp";
 
 export function ContactoPage() {
   const [submitted, setSubmitted] = useState(false);
@@ -104,8 +105,9 @@ export function ContactoPage() {
               />
               <ContactItem
                 icon={<MessageSquare className="h-4 w-4" />}
-                label="WhatsApp"
-                value="+56 9 XXXX XXXX"
+                label="WhatsApp (asistente virtual, responde al tiro)"
+                value={WHATSAPP_VISIBLE}
+                href={enlaceWhatsApp()}
               />
             </div>
 

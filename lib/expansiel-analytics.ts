@@ -133,7 +133,15 @@ export function initAutoTracking(): void {
         const href = a.getAttribute("href") || "";
         const text = (a.textContent || "").trim().slice(0, 80);
         if (/wa\.me|whatsapp\.com|api\.whatsapp/i.test(href)) {
-          track("whatsapp_click", { href, text });
+          // data-wa-pos / data-wa-articulo: dónde estaba el botón (components/marketing/WhatsApp.tsx).
+          const pos = a.getAttribute("data-wa-pos");
+          const articulo = a.getAttribute("data-wa-articulo");
+          track("whatsapp_click", {
+            href,
+            text,
+            ...(pos ? { posicion: pos } : {}),
+            ...(articulo ? { articulo } : {}),
+          });
         } else if (/^tel:/i.test(href)) {
           track("tel_click", { href, text });
         } else if (/^mailto:/i.test(href)) {

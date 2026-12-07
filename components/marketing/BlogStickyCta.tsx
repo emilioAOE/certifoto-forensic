@@ -2,18 +2,22 @@
 
 /**
  * Barra fija inferior en los artículos (solo móvil): aparece cuando el lector
- * lleva un tercio del artículo y se puede cerrar. En móvil el CTA del texto
- * queda lejos; esta barra es la salida más corta del blog a la app.
+ * lleva un tercio del artículo y se puede cerrar.
+ *
+ * Desde 2026-12-07 lleva a WhatsApp y no al certificado: en un mes, de 117
+ * lectores en celular solo 3 tocaron la barra del certificado y nadie pagó.
+ * Quien lee viene con un problema de arriendo; por WhatsApp el asistente le
+ * ofrece lo que calza (carta, contrato, certificado o un reporte de su caso).
+ * El certificado sigue en las cajas del medio y del final del artículo.
  */
 
 import { useEffect, useState } from "react";
-import Link from "next/link";
-import { ArrowRight, X } from "lucide-react";
-import { track } from "@/lib/expansiel-analytics";
+import { MessageCircle, X } from "lucide-react";
+import { WhatsAppLink } from "@/components/marketing/WhatsApp";
 
 const LS_KEY = "cf_blog_sticky_cerrado";
 
-export function BlogStickyCta({ slug }: { slug: string }) {
+export function BlogStickyCta({ slug, mensaje }: { slug: string; mensaje: string }) {
   const [visible, setVisible] = useState(false);
   const [cerrado, setCerrado] = useState(true);
 
@@ -50,22 +54,21 @@ export function BlogStickyCta({ slug }: { slug: string }) {
       <div className="flex items-center gap-2">
         <div className="flex-1 min-w-0">
           <p className="text-xs font-semibold text-gray-900 leading-tight">
-            Certifica tu entrega por $2.000
+            ¿Te está pasando esto?
           </p>
           <p className="text-[11px] text-gray-500 leading-tight">
-            Sin cuenta · contrato y fotos · PDF al instante
+            Te ayudamos al tiro · preguntar es gratis
           </p>
         </div>
-        <Link
-          href="/certificar"
-          onClick={() =>
-            track("blog_cta_click", { destino: "/certificar", articulo: slug, posicion: "sticky" })
-          }
-          className="inline-flex items-center gap-1 rounded-md bg-accent text-white px-3 py-2 text-xs font-semibold whitespace-nowrap"
+        <WhatsAppLink
+          mensaje={mensaje}
+          articulo={slug}
+          posicion="sticky"
+          className="inline-flex items-center gap-1.5 rounded-md bg-[#128C7E] text-white px-3 py-2 text-xs font-semibold whitespace-nowrap"
         >
-          Certificar
-          <ArrowRight className="h-3.5 w-3.5" />
-        </Link>
+          <MessageCircle className="h-3.5 w-3.5" />
+          WhatsApp
+        </WhatsAppLink>
         <button
           type="button"
           onClick={cerrar}

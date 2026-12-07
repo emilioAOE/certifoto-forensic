@@ -1,8 +1,10 @@
 "use client";
 
 import Link from "next/link";
-import { Fingerprint, Mail, MapPin } from "lucide-react";
+import { Fingerprint, Mail, MapPin, MessageCircle } from "lucide-react";
 import { INSTAGRAM_URL, INSTAGRAM_USUARIO } from "@/lib/redes";
+import { WhatsAppFlotanteDelPie, WhatsAppLink } from "@/components/marketing/WhatsApp";
+import { WHATSAPP_VISIBLE } from "@/lib/whatsapp";
 
 /** Glifo de Instagram (lucide 1.x ya no trae íconos de marcas). */
 function InstagramIcon({ className }: { className?: string }) {
@@ -49,6 +51,12 @@ export function LandingFooter() {
               <p className="flex items-center gap-2">
                 <Mail className="h-3.5 w-3.5" />
                 <a href="/contacto" className="hover:text-gray-700 transition-colors">Contáctanos</a>
+              </p>
+              <p className="flex items-center gap-2">
+                <MessageCircle className="h-3.5 w-3.5" />
+                <WhatsAppLink posicion="pie" className="hover:text-gray-700 transition-colors">
+                  WhatsApp {WHATSAPP_VISIBLE}
+                </WhatsAppLink>
               </p>
               <p className="flex items-center gap-2">
                 <InstagramIcon className="h-3.5 w-3.5" />
@@ -161,6 +169,7 @@ export function LandingFooter() {
           </p>
         </div>
       </div>
+      <WhatsAppFlotanteDelPie />
     </footer>
   );
 }
