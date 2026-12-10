@@ -4948,6 +4948,117 @@ Vuelve lo antes posible y registra el sector igual, dejando claro en qué fecha 
 
 La otra parte puede alegar que no fuiste cuidadoso o que tu calzado era inadecuado, y eso puede reducir el monto. Por eso conviene fotografiar también tus zapatos, la iluminación y la falta de señalización: son las respuestas a esos argumentos.`,
   },
+  {
+    slug: "vicios-ocultos-casa-comprada-fotos-prueba",
+    title: "Vicios ocultos en una casa comprada: cómo documentar con fotos la prueba para reclamar",
+    excerpt:
+      "Compraste la casa, pasó el primer invierno y apareció la humedad que nadie mencionó. Para reclamar por vicios ocultos hay que probar que el defecto existía antes de la venta y que no se podía ver. Así se arma ese registro fotográfico, desde la visita hasta el día en que aparece el problema.",
+    date: "2026-12-10",
+    author: "Equipo CertiFoto",
+    category: "Guías",
+    readMinutes: 8,
+    content: `Te entregaron la casa en marzo. Todo se veía bien: muros recién pintados, piso flotante nuevo en el living, cocina impecable. En junio llegaron las primeras lluvias fuertes y con ellas una mancha oscura detrás del clóset del dormitorio principal. Al raspar la pintura apareció lo que había debajo: humedad antigua, hongos y una capa de pasta que alguien aplicó para taparlo. El vendedor responde que la casa "se vendió en el estado en que se encontraba" y que tú la visitaste tres veces.
+
+Ese es el escenario típico de los vicios ocultos. Y en casi todos los casos la pelea se resuelve por lo mismo: qué se puede probar sobre cómo estaba la propiedad antes de la venta y cuándo apareció realmente el problema. Esta guía explica cómo armar ese registro con fotos que sirvan como prueba.
+
+> Esta nota es informativa y no constituye asesoría legal. Para tu caso particular, consulta a un abogado.
+
+## Qué es un vicio oculto y qué hay que probar
+
+El Código Civil regula los llamados **vicios redhibitorios** en la compraventa (artículos 1857 y siguientes). Para que un defecto de la propiedad dé derecho a reclamar, el artículo 1858 exige, en resumen, tres condiciones:
+
+- **Que existiera al tiempo de la venta.** Un daño que aparece por un hecho posterior, como un temporal o un mal uso del comprador, no cuenta.
+- **Que sea grave.** Que impida usar la propiedad para su fin natural o que la haga tan imperfecta que el comprador no la habría comprado, o la habría pagado mucho menos.
+- **Que sea oculto.** Que el vendedor no lo haya informado y que el comprador no lo haya podido conocer sin negligencia de su parte.
+
+Con eso, el comprador puede pedir que se deje sin efecto la venta o que se rebaje el precio (artículo 1860). Y si el vendedor conocía el vicio y no lo declaró, además puede tener que indemnizar los perjuicios (artículo 1861).
+
+Fíjate en que las tres condiciones son preguntas de hecho, y que las fotos pueden responder buena parte de ellas: cómo se veía la casa cuando la visitaste, qué no se podía ver y desde cuándo existe el daño.
+
+## Los plazos son cortos: documenta apenas aparezca el problema
+
+Este es el punto que más se subestima. La acción para dejar sin efecto la venta de un bien raíz por vicios redhibitorios prescribe en **un año** contado desde la entrega real (artículo 1866), y la acción para pedir solo la rebaja del precio, en **dieciocho meses** (artículo 1869). Si el defecto aparece en el segundo invierno, el margen ya es estrecho.
+
+Si compraste una vivienda nueva a una inmobiliaria, existe además el régimen del artículo 18 de la Ley General de Urbanismo y Construcciones, que hace responsable al primer vendedor por fallas de construcción con plazos distintos según se trate de la estructura, de las instalaciones o de las terminaciones. Las fotos importan igual en ambos casos: sin ellas, cualquier plazo es letra muerta.
+
+## Antes de comprar: el registro que casi nadie hace
+
+La mejor prueba de que un defecto estaba oculto es un registro de cómo se veía la propiedad cuando la recorriste. No se trata de buscar problemas como un perito, sino de dejar constancia de lo que un comprador razonable podía ver.
+
+**1. La visita decisiva.** Fotografía cada recinto con una toma general y detalles de muros, cielos, pisos, ventanas y esquinas. Si algo está recién pintado o con piso nuevo, deja constancia: no es un vicio en sí, pero ayuda a explicar después por qué el daño no era visible.
+
+**2. Los lugares "difíciles".** Detrás de muebles que no se movieron, entretechos con acceso cerrado, bodegas con llave, el interior de closets llenos. Si no te dejaron ver algo, fotografía la puerta cerrada o el mueble que lo tapaba y anota que no hubo acceso.
+
+**3. Lo que te dijeron.** Si el vendedor o el corredor afirmó por escrito que la casa no tenía filtraciones, problemas eléctricos o termitas, guarda ese mensaje o correo junto con las fotos. Las declaraciones del vendedor son clave para probar que el vicio no fue informado.
+
+**4. La entrega material.** El día de las llaves, repite el recorrido completo y levanta un acta de entrega con fotos. Es el punto de comparación más fuerte que vas a tener.
+
+## Cuando aparece el defecto: qué fotografiar, en orden
+
+**1. El daño tal como lo encontraste.** Antes de tocar nada. Toma general del recinto desde la puerta y luego el detalle, con una huincha como referencia de escala.
+
+**2. Las señales de antigüedad.** Esto es lo más importante, porque responde a la pregunta de si el vicio existía antes de la venta. Busca y registra:
+
+- Capas de pintura superpuestas sobre manchas antiguas o masillas que tapan grietas.
+- Hongos en distintas etapas, maderas podridas o metal muy oxidado, que no se forman en pocas semanas.
+- Reparaciones caseras escondidas: parches, siliconas, cintas o piezas improvisadas.
+- Galerías de termitas o daño acumulado en vigas del entretecho.
+
+**3. La apertura progresiva.** Si un técnico abre un muro, levanta el piso o revisa el entretecho, fotografía cada capa a medida que aparece. Esa secuencia, con fecha verificable, muestra lo que estaba escondido bajo las terminaciones.
+
+**4. El contexto.** Fotos del exterior, de la techumbre y de las bajadas de aguas lluvia, que ayudan a descartar que el daño se deba a algo ocurrido después de la compra.
+
+**5. La evolución.** Repite el registro desde los mismos puntos cada vez que el daño avance, después de cada lluvia relevante y antes de cualquier reparación.
+
+## Cómo tomarlas para que no se puedan cuestionar
+
+- **Sin filtros ni ediciones.** Un ajuste de brillo "para que se vea mejor" permite cuestionar todo el set.
+- **Con buena luz.** Una linterna de lado marca el relieve de la humedad y de los parches.
+- **Conserva los archivos originales.** Las fotos que se reenvían por WhatsApp pierden metadatos y calidad.
+- **Fecha y contenido verificables.** Certifica los originales con un mecanismo que acredite cuándo existían y que no fueron modificados. Es lo que hace CertiFoto: cada imagen queda con sello de fecha y huella digital SHA-256 que cualquier tercero puede verificar.
+
+La Ley 19.799 reconoce validez a los documentos electrónicos, y una fotografía digital lo es. Lo que se discute no es si se admite, sino cuánto peso tiene, y ese peso depende de poder demostrar que nadie la alteró.
+
+## Lo que acompaña a las fotos
+
+Las imágenes muestran el daño, pero el reclamo necesita más piezas:
+
+- **Informe técnico.** Un constructor, ingeniero o perito que explique la causa del defecto y, sobre todo, su antigüedad aproximada.
+- **Presupuestos de reparación**, idealmente más de uno.
+- **La promesa y la escritura**, para revisar qué se dijo sobre el estado de la propiedad.
+- **Avisos por escrito al vendedor**, con las fotos adjuntas y la fecha en que los enviaste.
+
+Antes de iniciar un reclamo formal conviene entender bien las opciones y la estrategia según el tipo de defecto. Esta guía explica [qué hacer ante vicios ocultos al comprar una propiedad en Chile](https://www.resuelvepropiedades.cl/blog/vicios-ocultos-compra-propiedad-chile/), con las acciones disponibles y los errores que conviene evitar.
+
+## Si eres el vendedor: las fotos también te protegen
+
+El registro funciona en ambos sentidos. Si vas a vender, fotografiar el estado de la propiedad antes de publicarla y declarar por escrito los defectos que conoces reduce mucho el riesgo de un reclamo posterior. Un set certificado de la entrega permite demostrar que un daño que aparece meses después no existía o se debió al uso del nuevo dueño.
+
+## Errores frecuentes
+
+- **Reparar antes de documentar.** Una vez que el maestro cierra el muro, la prueba desaparece.
+- **Fotografiar solo el daño, no las señales de antigüedad.** Una mancha prueba que hay humedad; la pintura sobre la mancha prueba que alguien la tapó.
+- **Dejar pasar los meses.** Los plazos del Código Civil corren desde la entrega, no desde que te diste cuenta.
+- **Confiar en fotos sin fecha verificable.** Son fáciles de cuestionar justo cuando más importan.
+
+## Preguntas frecuentes
+
+### ¿Las fotos bastan para probar un vicio oculto?
+
+Rara vez solas. Lo habitual es combinarlas con un informe técnico sobre la causa y la antigüedad del daño. Las fotos con fecha verificable le dan sustento a ese informe y muestran la secuencia de lo que se encontró.
+
+### ¿Sirve si no fotografié la casa antes de comprarla?
+
+Sí. Puedes documentar el daño apenas aparezca y, sobre todo, las señales que indican que es antiguo. Revisa también si existen fotos de la publicación de venta: muchas veces muestran el estado previo de los recintos.
+
+### ¿Qué pasa si el vendedor dice que la compré "en el estado en que se encuentra"?
+
+Esa cláusula no siempre impide reclamar, en especial si el vendedor conocía el defecto y lo ocultó. Cómo se aplica a tu caso es una pregunta para un abogado, y las fotos de reparaciones escondidas suelen ser centrales en esa discusión.
+
+### ¿Puedo reparar mientras se resuelve el reclamo?
+
+Si el daño empeora o hay riesgo, sí, pero antes registra todo, consigue un informe técnico y presupuestos, y avisa por escrito al vendedor con las fotos adjuntas.`,
+  },
 ];
 
 /**
