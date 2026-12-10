@@ -27,6 +27,7 @@ const norma = (id: string, label: string): FuenteLegal => ({
 
 const LEY_18101 = ley("18.101", "Ley 18.101, sobre arrendamiento de predios urbanos");
 const CODIGO_CIVIL = norma("172986", "Código Civil, Título XXVI, del contrato de arrendamiento");
+const CODIGO_CIVIL_VICIOS = norma("172986", "Código Civil, arts. 1857 a 1870: vicios redhibitorios en la compraventa");
 const LEY_21461 = ley("21.461", "Ley 21.461 (\"Devuélveme mi casa\"), procedimiento monitorio de arriendo");
 const LEY_21442 = ley("21.442", "Ley 21.442, sobre copropiedad inmobiliaria");
 const LEY_21020 = ley("21.020", "Ley 21.020, sobre tenencia responsable de mascotas");
@@ -63,6 +64,7 @@ const POR_SLUG: Record<string, FuenteLegal[]> = {
   "fotos-estado-propiedad-compraventa-entrega": [CODIGO_CIVIL, LGUC],
   "acta-recepcion-departamento-nuevo-inmobiliaria": [LGUC, LEY_19496, CODIGO_CIVIL],
   "acta-entrega-local-comercial-arriendo": [LEY_18101, CODIGO_CIVIL],
+  "vicios-ocultos-casa-comprada-fotos-prueba": [CODIGO_CIVIL_VICIOS, LGUC, LEY_19799],
 };
 
 const POR_DEFECTO: FuenteLegal[] = [LEY_18101, CODIGO_CIVIL];
