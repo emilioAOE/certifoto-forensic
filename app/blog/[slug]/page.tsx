@@ -41,6 +41,7 @@ export function generateMetadata({ params }: { params: { slug: string } }) {
       description: post.excerpt,
       url: `${SITE_URL}/blog/${post.slug}`,
       publishedTime: post.date,
+      modifiedTime: post.updated ?? post.date,
       authors: [post.author],
       tags: [post.category],
       images: [
@@ -78,7 +79,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
     description: post.excerpt,
     image: [`${SITE_URL}/blog/${post.slug}/og`],
     datePublished: post.date,
-    dateModified: post.date,
+    dateModified: post.updated ?? post.date,
     author: {
       "@type": "Organization",
       name: "CertiFoto",
@@ -157,7 +158,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
           </span>
           {" · "}
           Actualizado:{" "}
-          <time dateTime={post.date}>{formatDate(post.date)}</time>
+          <time dateTime={post.updated ?? post.date}>{formatDate(post.updated ?? post.date)}</time>
         </p>
 
         <p className="text-lg text-gray-600 mt-5 leading-relaxed">

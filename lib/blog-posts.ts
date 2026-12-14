@@ -20,6 +20,8 @@ export interface BlogPost {
   title: string;
   excerpt: string;
   date: string; // ISO
+  /** Fecha ISO de la ultima actualizacion de fondo (dateModified / sitemap). */
+  updated?: string;
   author: string;
   category: string;
   readMinutes: number;
@@ -956,18 +958,26 @@ El procedimiento monitorio está orientado principalmente al término por no pag
   {
     slug: "aviso-termino-contrato-arriendo-carta-modelo",
     title: "Aviso de término de contrato de arriendo: plazos y carta modelo",
-    excerpt: "Todo sobre la carta aviso de término de arriendo: plazos según tipo de contrato, qué incluir, cómo notificar y un modelo listo para usar en Chile.",
+    excerpt: "Carta de aviso de término de arriendo en Chile: cuántos días antes avisar según seas arrendatario o arrendador, cómo notificar con constancia y un modelo listo para copiar.",
     date: "2026-06-04",
+    updated: "2026-12-14",
     author: "Equipo CertiFoto",
     category: "Legal",
-    readMinutes: 7,
+    readMinutes: 11,
     content: `Enviar la carta aviso de término de arriendo a tiempo y de la forma correcta puede ser la diferencia entre cerrar el contrato sin problemas y quedar expuesto a cobros adicionales, pérdida de la garantía o incluso una demanda. Es un trámite que parece simple, pero tiene plazos y requisitos legales que muchos arrendatarios y arrendadores desconocen.
 
 > Esta nota es informativa y no constituye asesoría legal. Para tu caso particular, consulta a un abogado.
 
+## Respuesta rápida: con cuánta anticipación avisar
+
+- **Si eres arrendatario:** avisa con la anticipación que diga tu contrato, que normalmente es de 30 a 60 días. Si el contrato no dice nada y pagas mes a mes, la regla general del Código Civil es avisar con al menos un período de pago de anticipación, es decir, un mes.
+- **Si eres arrendador y el contrato es indefinido o mes a mes:** el aviso (desahucio) debe hacerse judicialmente o por notificación personal de un notario. El arrendatario tiene dos meses para irse, más un mes por cada año completo que lleve en la propiedad, con un tope de seis meses.
+- **Si el contrato es a plazo fijo con renovación automática:** avisa que no renovarás antes del plazo que fije la cláusula de renovación, que suele ser de 30, 45 o 60 días antes del vencimiento.
+- **En todos los casos:** avisa por escrito y por un medio que pruebe la fecha de recepción. Una carta sin constancia de entrega vale poco si después hay conflicto.
+
 ## Por qué importa notificar correctamente
 
-La Ley 18.101, que regula los arrendamientos de predios urbanos en Chile, establece obligaciones de aviso previo antes de dar por terminado un contrato. Si no se cumple con esos plazos o no queda constancia de la notificación, la parte que avisó puede quedar como si nunca hubiera comunicado su intención, y el contrato continúa vigente con todas sus consecuencias.
+La Ley 18.101, que regula los arrendamientos de predios urbanos en Chile, y el Código Civil establecen reglas de aviso previo antes de dar por terminado un contrato. Si no se cumple con esos plazos o no queda constancia de la notificación, la parte que avisó puede quedar como si nunca hubiera comunicado su intención, y el contrato continúa vigente con todas sus consecuencias.
 
 Además, si más adelante surge un conflicto sobre quién debía pagar qué, o si el contrato terminó efectivamente en tal fecha, la carta de aviso con fecha cierta es la prueba más directa.
 
@@ -975,19 +985,44 @@ Además, si más adelante surge un conflicto sobre quién debía pagar qué, o s
 
 ### Contrato de arriendo indefinido
 
-Para los contratos sin plazo fijo, la Ley 18.101 establece que cualquiera de las partes puede poner término al contrato dando aviso a la otra con **a lo menos dos meses de anticipación**. Ese plazo empieza a correr desde que el aviso llega efectivamente a la contraparte, no desde que se envía.
+En los contratos sin plazo fijo y en los pactados mes a mes, la regla cambia según quién avisa.
 
-Esto significa que si envías la carta el 15 de junio, el contrato podrá terminar como mínimo el 15 de agosto —siempre que la otra parte la haya recibido el mismo día.
+**Si avisa el arrendador**, la Ley 18.101 exige que el desahucio se haga judicialmente o mediante notificación personal efectuada por un notario. Desde esa notificación el arrendatario tiene **dos meses** para restituir la propiedad, plazo que aumenta en **un mes por cada año completo** que haya ocupado el inmueble, con un máximo de **seis meses** en total. Una carta simple del arrendador no hace correr ese plazo legal.
+
+**Si avisa el arrendatario**, la Ley 18.101 no fija un plazo especial: manda el contrato y, si este no dice nada, la regla del Código Civil de avisar con una anticipación igual al período de pago (un mes, si la renta es mensual). La mayoría de los contratos pide entre 30 y 60 días.
+
+En ambos casos el plazo corre desde que el aviso llega efectivamente a la contraparte, no desde que se envía. Además, el arrendatario que recibe el desahucio puede irse antes de que venza el plazo y solo paga la renta hasta el día en que restituye la propiedad.
+
+Si no sabes cuál de los dos tipos de contrato tienes, revisa [contrato de arriendo a plazo fijo o indefinido: diferencias](/blog/contrato-arriendo-plazo-fijo-vs-indefinido).
 
 ### Contrato a plazo fijo
 
 En este caso, el contrato termina al vencimiento del plazo pactado. En principio, no es obligatorio avisar con anticipación si ambas partes conocen la fecha de término. Sin embargo, muchos contratos incluyen una **cláusula de renovación automática** que obliga a notificar con antelación si no se desea renovar. Lee tu contrato: probablemente establece un plazo de 30, 45 o 60 días para avisar que no se renovará.
+
+Hay una regla especial para el arrendador en contratos a plazo fijo de hasta un año: si el arrendatario no se va al vencimiento, la restitución solo puede pedirse judicialmente, y el arrendatario tiene dos meses desde que se le notifica la demanda.
 
 Si no avisas a tiempo en un contrato con renovación automática, el contrato se extiende automáticamente según sus términos. Puedes revisar cómo funciona ese mecanismo en [renovación automática del contrato de arriendo](/blog/renovacion-automatica-contrato-arriendo).
 
 ### Término anticipado dentro del plazo fijo
 
 Si quien avisa quiere salir antes del vencimiento, aplican las reglas del término anticipado: revisión de cláusulas de salida, posibles multas y acuerdo entre partes. Más detalle en [cómo terminar un contrato de arriendo antes de tiempo](/blog/terminar-contrato-arriendo-antes-de-tiempo).
+
+Un caso que conviene conocer: en contratos de vivienda a plazo fijo de un año o más, si el contrato prohíbe subarrendar, la Ley 18.101 permite al arrendatario poner término anticipado sin pagar la renta del período que falte.
+
+## Plazos de aviso de un vistazo
+
+- **Arrendatario, contrato indefinido o mes a mes:** lo que diga el contrato (habitual: 30 a 60 días); en su defecto, un período de pago.
+- **Arrendador, contrato indefinido o mes a mes:** dos meses desde la notificación judicial o notarial, más un mes por año completo de ocupación, con tope de seis meses.
+- **Arrendador, plazo fijo de hasta un año:** restitución por vía judicial; dos meses desde la notificación de la demanda.
+- **Cualquiera de las partes, plazo fijo con renovación automática:** aviso de no renovación dentro del plazo de la cláusula (habitual: 30 a 60 días antes del vencimiento).
+- **Arrendatario, plazo fijo de un año o más con prohibición de subarrendar:** puede terminar antes sin pagar las rentas que falten.
+
+## Ejemplo con fechas
+
+Marcela arrienda un departamento hace tres años y medio con un contrato que se renovó como indefinido. Su contrato le exige avisar con 60 días.
+
+- **Si Marcela quiere irse el 31 de marzo:** su aviso debe llegar al arrendador a más tardar el 30 de enero. Si lo manda por carta certificada, conviene despacharla al menos una semana antes, porque lo que cuenta es la fecha de recepción.
+- **Si es el arrendador quien quiere recuperar el departamento:** debe notificarla por notario o judicialmente. Como Marcela lleva tres años completos, el plazo es de dos meses más tres: cinco meses. Notificada el 10 de enero, tiene hasta el 10 de junio para entregar, y si se va antes solo paga hasta ese día.
 
 ## Qué debe contener la carta de aviso
 
@@ -1056,21 +1091,34 @@ Saluda atentamente,
 
 ---
 
+Si necesitas además el documento para la entrega, puedes descargar la [plantilla de acta de entrega](/plantilla) y completarla el día de la devolución.
+
+## Errores frecuentes que invalidan o complican el aviso
+
+- **Avisar solo de palabra o por WhatsApp.** Sin un medio con fecha cierta, la otra parte puede negar que recibió el aviso.
+- **Contar el plazo desde el envío.** El plazo corre desde la recepción. Una carta certificada retirada diez días después atrasa todo diez días.
+- **Enviar el aviso a una dirección distinta de la del contrato.** Usa el domicilio o correo que el contrato fija para notificaciones.
+- **Dejar de pagar el último mes "a cuenta de la garantía".** La garantía no es renta adelantada; descontarla por tu cuenta te deja en mora y debilita tu posición para recuperarla.
+- **Arrendador que avisa por carta simple en un contrato indefinido.** El plazo legal de desahucio solo corre con notificación judicial o notarial.
+- **No documentar el estado de la propiedad al entregar.** Sin acta y fotos fechadas, la discusión sobre daños queda en palabra contra palabra.
+
 ## Después de enviar el aviso: los siguientes pasos
 
 Una vez enviado el aviso, marca en el calendario la fecha de término y comienza a preparar la entrega del inmueble. Coordina con la contraparte la revisión del estado del inmueble y la devolución de llaves.
 
 Es fundamental levantar un **acta de devolución** el día de la entrega. Ese documento, con fotos registradas y descripción del estado de cada espacio, es la evidencia que protege tanto al arrendatario (para recuperar la garantía íntegra) como al arrendador (para cobrar daños si los hay). CertiFoto genera ese acta gratis y entrega un certificado PDF con hash SHA-256 al momento de certificar. [Crea tu acta de devolución aquí](/dashboard).
 
+Antes de la entrega, revisa qué arreglos son de tu cargo en [mantenciones del arrendatario y del arrendador según la ley](/blog/mantenciones-arrendatario-arrendador-ley-chile) y sigue la pauta de [cómo devolver el departamento sin perder la garantía](/blog/devolver-departamento-sin-perder-garantia). Si después de entregar no te devuelven el dinero, mira [cómo recuperar la garantía del arriendo](/blog/como-recuperar-garantia-arriendo-chile).
+
 ## En resumen
 
-La carta de aviso de término de arriendo debe enviarse con la anticipación que establece la ley o el contrato, contener los datos básicos de identificación y la fecha de término, y entregarse por un medio que deje constancia fehaciente de la recepción. La carta certificada es la opción más accesible; la notarial, la más robusta. Usar el modelo como base y ajustarlo a tu caso reduce el riesgo de errores que pueden invalidar el aviso o extender el contrato más de lo deseado.
+La carta de aviso de término de arriendo debe enviarse con la anticipación que establece el contrato o la ley (que no es la misma para arrendatario y arrendador), contener los datos básicos de identificación y la fecha de término, y entregarse por un medio que deje constancia fehaciente de la recepción. La carta certificada es la opción más accesible; la notarial, la más robusta. Usar el modelo como base y ajustarlo a tu caso reduce el riesgo de errores que pueden invalidar el aviso o extender el contrato más de lo deseado.
 
 ## Preguntas frecuentes
 
 ### ¿Con cuánta anticipación debo enviar el aviso de término?
 
-Depende del tipo de contrato y de lo pactado. En contratos de plazo indefinido o mes a mes suele exigirse un desahucio con anticipación, mientras que en los de plazo fijo el contrato termina al vencer si se avisa la no renovación a tiempo. Lo clave es respetar el plazo del contrato y de la Ley 18.101 para que el aviso surta efecto.
+Depende de quién avisa y del tipo de contrato. El arrendatario debe respetar el plazo de su contrato, normalmente 30 a 60 días, o un período de pago si el contrato no dice nada. El arrendador de un contrato indefinido o mes a mes debe dar dos meses desde la notificación judicial o notarial, más un mes por cada año completo de ocupación, con tope de seis meses. En plazo fijo con renovación automática, el aviso de no renovación debe llegar dentro del plazo de esa cláusula.
 
 ### ¿Cómo debo notificar el aviso para que tenga validez?
 
@@ -1082,7 +1130,27 @@ La individualización de las partes y del inmueble, la referencia al contrato, l
 
 ### ¿Qué pasa si no envío el aviso a tiempo?
 
-El contrato puede renovarse o prorrogarse por tácita reconducción en las mismas condiciones, obligándote a esperar un nuevo periodo. Por eso el aviso oportuno y con constancia es la forma más simple de cerrar el contrato en la fecha que corresponde.`,
+El contrato puede renovarse o prorrogarse por tácita reconducción en las mismas condiciones, obligándote a esperar un nuevo periodo. Por eso el aviso oportuno y con constancia es la forma más simple de cerrar el contrato en la fecha que corresponde.
+
+### ¿Puedo avisar el término del arriendo por WhatsApp o correo electrónico?
+
+Sirve como respaldo, pero no conviene que sea el único medio. El correo electrónico es suficiente cuando el contrato lo reconoce como canal de notificación. Si no lo hace, acompáñalo de carta certificada o notificación notarial. Y si quien avisa es el arrendador de un contrato indefinido, la ley exige notificación judicial o por notario.
+
+### ¿Puedo usar el mes de garantía para pagar el último mes de arriendo?
+
+No, salvo que el arrendador lo acepte por escrito. La garantía responde por daños y deudas al término del contrato y se liquida después de la entrega. Dejar de pagar el último mes te constituye en mora y le da al arrendador un motivo para retener la garantía.
+
+### ¿Tengo que pagar arriendo durante los meses de aviso?
+
+Sí, la renta se paga mientras ocupes la propiedad. Cuando el aviso lo da el arrendador, el arrendatario puede irse antes de que venza el plazo y solo paga hasta el día en que restituye el inmueble.
+
+### ¿El arrendador puede pedirme la propiedad sin dar un motivo?
+
+En un contrato indefinido o mes a mes, sí: el desahucio no requiere causa, pero debe notificarse judicialmente o por notario y respetar el plazo de dos a seis meses. En un contrato a plazo fijo vigente, el arrendador debe esperar el vencimiento, salvo incumplimiento del arrendatario, como el no pago de la renta.
+
+### ¿Qué pasa si el arrendatario no se va en la fecha avisada?
+
+El arrendador no puede cambiar la chapa ni sacar las cosas por su cuenta. Debe pedir la restitución ante el juzgado civil. El procedimiento se explica en [Ley Devuélveme Mi Casa: cómo funciona el desalojo](/blog/ley-devuelveme-mi-casa-21461-desalojo).`,
   },
   {
     slug: "gastos-comunes-quien-paga-arriendo",
