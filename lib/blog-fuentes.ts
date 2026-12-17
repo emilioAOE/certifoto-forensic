@@ -65,6 +65,7 @@ const POR_SLUG: Record<string, FuenteLegal[]> = {
   "acta-recepcion-departamento-nuevo-inmobiliaria": [LGUC, LEY_19496, CODIGO_CIVIL],
   "acta-entrega-local-comercial-arriendo": [LEY_18101, CODIGO_CIVIL],
   "vicios-ocultos-casa-comprada-fotos-prueba": [CODIGO_CIVIL_VICIOS, LGUC, LEY_19799],
+  "departamento-distinto-fotos-aviso-arriendo-como-probar": [CODIGO_CIVIL, LEY_18101, LEY_19799],
 };
 
 const POR_DEFECTO: FuenteLegal[] = [LEY_18101, CODIGO_CIVIL];

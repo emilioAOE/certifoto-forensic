@@ -5127,6 +5127,120 @@ Esa cláusula no siempre impide reclamar, en especial si el vendedor conocía el
 
 Si el daño empeora o hay riesgo, sí, pero antes registra todo, consigue un informe técnico y presupuestos, y avisa por escrito al vendedor con las fotos adjuntas.`,
   },
+  {
+    slug: "departamento-distinto-fotos-aviso-arriendo-como-probar",
+    title: "Departamento distinto a las fotos del aviso de arriendo: cómo documentar la diferencia y qué puedes reclamar",
+    excerpt:
+      "En el aviso se veía luminoso, con cocina equipada y piso de madera. El día de la entrega había humedad, faltaban artefactos y el piso era otro. Para reclamar necesitas probar dos cosas: qué te ofrecieron y qué te entregaron. Así se arma ese registro antes de firmar el acta.",
+    date: "2026-12-17",
+    author: "Equipo CertiFoto",
+    category: "Arrendar",
+    readMinutes: 8,
+    content: `Viste el aviso en un portal: living amplio, cocina con horno y encimera, piso de madera, ventanales con buena luz. Escribiste, coordinaste y, como el corredor decía que había otros interesados, pagaste la garantía y el primer mes casi sin visitar. El día de la entrega abres la puerta y el departamento es otro: el piso es un flotante gastado, falta el horno, hay manchas de humedad en el dormitorio y los ventanales dan a un muro. Cuando lo planteas, te responden que "las fotos eran referenciales" y que el contrato no dice nada de eso.
+
+Es más común de lo que parece, sobre todo cuando se arrienda a distancia o con apuro. Y casi siempre la discusión termina en lo mismo: qué se puede probar sobre lo que se ofreció y sobre lo que se entregó. Esta guía explica cómo dejar ambas cosas registradas.
+
+> Esta nota es informativa y no constituye asesoría legal. Para tu caso particular, consulta a un abogado.
+
+## Qué dice la ley sobre el estado del departamento arrendado
+
+El Código Civil regula el arrendamiento en su Título XXVI. Las reglas que importan aquí son pocas y claras:
+
+- **El arrendador debe entregar la cosa arrendada** y mantenerla en estado de servir para el fin para el que se arrendó (artículo 1924).
+- **Si el mal estado o la calidad de la cosa impide usarla para lo que se arrendó**, el arrendatario puede pedir que el contrato termine, aunque el arrendador no conociera el problema al celebrarlo; y si el impedimento es solo parcial, el juez decide si corresponde terminar el contrato o rebajar la renta (artículo 1932).
+- **En ciertos casos procede además una indemnización**, en especial cuando el defecto existía antes del contrato o el arrendador lo conocía (artículo 1933).
+
+La Ley 18.101 complementa estas reglas para los predios urbanos, sobre todo en materia de plazos, desahucio y procedimiento.
+
+Fíjate en que nada de esto depende de las fotos del aviso por sí solas. Lo que importa es la diferencia entre lo que se acordó arrendar y lo que efectivamente recibiste. Por eso el aviso es una pieza de prueba: ayuda a mostrar qué se ofreció, qué se tuvo en cuenta al contratar y qué características daba por incluidas el arrendador.
+
+## Las dos cosas que tienes que poder probar
+
+Cualquier reclamo de este tipo descansa en dos registros:
+
+1. **Lo que te ofrecieron:** el aviso publicado, los mensajes con el corredor o el dueño, el contrato y su inventario, si lo tiene.
+2. **Lo que te entregaron:** el estado real del departamento el día de las llaves, documentado con fotos y un acta de entrega.
+
+Si falta cualquiera de los dos, la conversación se vuelve tu palabra contra la del arrendador. Con ambos, la diferencia queda a la vista.
+
+## Antes de firmar: guarda el aviso y la conversación
+
+Los avisos de arriendo se editan, se despublican o se reemplazan apenas el departamento se arrienda. Si no los guardas a tiempo, desaparecen justo cuando los necesitas.
+
+- **El aviso completo.** No solo las fotos: también el texto, la superficie declarada, el listado de equipamiento ("cocina equipada", "con estacionamiento", "amoblado"), el precio y los gastos comunes informados.
+- **La ficha del corredor o del dueño.** Nombre, perfil y datos de contacto que aparecían en la publicación.
+- **Los mensajes.** Las respuestas por WhatsApp o correo donde te confirmaron características ("sí, incluye horno", "la humedad se arregló el año pasado"). Exporta el chat completo en vez de guardar capturas sueltas.
+
+Una captura de pantalla sirve como apoyo, pero es fácil de cuestionar: no muestra de dónde salió ni si alguien la retocó. Si el aviso es clave para tu caso, conviene [guardar el aviso publicado tal como aparecía](https://tintatech.com/es/blog/como-guardar-una-pagina-web-como-prueba), con la dirección de la página, la fecha y una huella que permita verificar que no se alteró después. Ojo con el alcance: un registro así acredita la integridad del archivo y la fecha en que existía, no quién redactó el aviso ni si lo que decía era cierto, y su valor como prueba lo decide el tribunal en cada caso.
+
+## El día de la entrega: fotografía la diferencia
+
+Aquí las fotos son tu herramienta principal. La idea no es solo mostrar el estado del departamento, sino hacer evidente la distancia con lo ofrecido.
+
+**1. Recorrido general.** Cada recinto desde la puerta, con una toma amplia que permita reconocerlo. Si el aviso mostraba un ángulo concreto del living o la cocina, intenta repetir ese mismo encuadre: la comparación lado a lado habla sola.
+
+**2. Lo que falta.** Si el aviso incluía horno, refrigerador, cortinas, muebles o estacionamiento, fotografía el lugar donde deberían estar. Un espacio vacío en la cocina con los enchufes a la vista es evidencia de que el artefacto no está.
+
+**3. Lo que no se veía en el aviso.** Humedad, hongos, grietas, vidrios trizados, pisos dañados, artefactos que no funcionan. Toma general y detalle, con una huincha o un objeto conocido como referencia de escala.
+
+**4. Lo que cambió respecto de lo prometido.** Materiales distintos (piso, cubiertas), orientación y luz, vista. Para la luz, fotografía a una hora parecida a la que muestran las fotos del aviso.
+
+**5. Funcionamiento.** Graba un video breve de llaves que gotean, enchufes sin corriente o calefón que no enciende. Un video corto vale más que una descripción.
+
+## Cómo tomarlas para que no se puedan cuestionar
+
+- **Sin filtros ni ediciones.** Cualquier ajuste permite poner en duda todo el set.
+- **Archivos originales.** Las fotos reenviadas por WhatsApp pierden metadatos y resolución; guarda las que salen directo de la cámara.
+- **Fecha y contenido verificables.** Certifica las fotos el mismo día de la entrega con un mecanismo que acredite cuándo existían y que no se modificaron. Es lo que hace CertiFoto: cada imagen queda con sello de fecha y huella digital SHA-256 que cualquier tercero puede verificar.
+
+La Ley 19.799 reconoce validez a los documentos electrónicos, y tanto una fotografía digital como una página guardada lo son. Lo que se discute en un conflicto no suele ser si se admiten, sino cuánto peso tienen, y ese peso depende de poder demostrar que nadie las alteró.
+
+## El acta de entrega: no firmes "en buen estado" si no lo está
+
+Muchos contratos traen una cláusula que dice que el arrendatario recibe el inmueble "en perfecto estado y a su entera satisfacción". Si firmas eso sin observaciones, después será difícil sostener lo contrario.
+
+- **Anota cada diferencia en el acta**, con el detalle de lo que falta o está dañado, y adjunta las fotos.
+- **Si el arrendador no quiere incluir observaciones**, envíale ese mismo día un correo o mensaje con la lista y las fotos certificadas. Queda constancia de que lo informaste desde el primer momento.
+- **Pide por escrito qué se va a reparar o reponer y en qué plazo.** Si se compromete, guarda esa respuesta.
+
+Ese registro te protege dos veces: ahora, para exigir que se corrija lo ofrecido, y al final del contrato, para que no te descuenten de la garantía daños que ya estaban.
+
+## Qué puedes pedir y por dónde empezar
+
+Según la gravedad, las opciones van desde lo más simple a lo más formal:
+
+- **Que se reponga o repare** lo que faltaba o estaba dañado, en un plazo acordado.
+- **Una rebaja de la renta** mientras el departamento no esté en las condiciones ofrecidas, acordada por escrito.
+- **Poner término al contrato** si el estado impide usar el departamento para vivir en él, como permite el artículo 1932, y discutir la devolución de lo pagado y, si corresponde, una indemnización.
+
+Lo habitual es partir por una comunicación escrita con el detalle y las fotos, y escalar solo si no hay respuesta. Cuál de estas vías conviene en tu caso, y cómo plantearla, es una pregunta para un abogado: las cláusulas del contrato y lo que firmaste en el acta pesan mucho.
+
+## Errores frecuentes
+
+- **Pagar sin visitar ni guardar el aviso.** Si después el aviso desaparece, pierdes la mitad de la prueba.
+- **Firmar el acta sin observaciones** "para no partir mal". Es lo primero que te van a mostrar si reclamas.
+- **Guardar solo capturas del aviso.** Son fáciles de cuestionar; guarda la página completa con su dirección y fecha.
+- **Arreglar por tu cuenta antes de documentar.** Si reparas sin fotos ni aviso al arrendador, después no podrás probar el estado original ni cobrar el gasto.
+- **Dejar pasar semanas.** Mientras más tiempo pasa, más fácil es que el arrendador diga que el daño lo causaste tú.
+
+## Preguntas frecuentes
+
+### ¿Las fotos del aviso de arriendo son vinculantes?
+
+No automáticamente. El contrato es el documento principal, pero el aviso ayuda a mostrar qué se ofreció y qué se tuvo en cuenta al contratar. Si el contrato es vago sobre el equipamiento o el estado, el aviso y los mensajes con el arrendador cobran más importancia.
+
+### ¿Qué pasa si el arrendador ya borró el aviso?
+
+Puedes reconstruirlo con lo que tengas: mensajes donde se describían las características, capturas que hayas tomado, correos del corredor. Por eso conviene guardar el aviso apenas te interesa el departamento, no cuando aparece el problema.
+
+### ¿Puedo dejar de pagar el arriendo si el departamento no es como en las fotos?
+
+No es recomendable hacerlo por tu cuenta: dejar de pagar puede exponerte a una demanda por no pago. Lo prudente es reclamar por escrito, con las fotos, y buscar un acuerdo de rebaja o término. Antes de cualquier medida de ese tipo, consulta a un abogado.
+
+### ¿Sirve documentar si ya firmé el acta "en buen estado"?
+
+Sí, aunque cuesta más. Documenta de inmediato y con fecha verificable lo que encontraste, especialmente lo que no se podía advertir en la entrega (humedad que aparece con la primera lluvia, artefactos que fallan al usarlos), y comunícalo por escrito al arrendador cuanto antes.`,
+  },
 ];
 
 /**
